@@ -19,7 +19,4 @@ This project is a simple JavaScript application that demonstrates basic programm
 - Easy to understand and modify.
 
 ## Author
-**Hilda Mwangi**
-
-## GitHub Repository
-(Add your GitHub repository link here after pushing your project.)
+**Hilda Mwangi*
